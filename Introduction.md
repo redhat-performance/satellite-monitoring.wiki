@@ -10,4 +10,4 @@ The following setup is currently provided by the satellite-monitoring:
 * graphite
 
 If you want to setup a monitoring for your Satellite installation, follow on
-with the file.
+with the guide.
